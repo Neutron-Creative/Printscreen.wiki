@@ -1,1 +1,1 @@
-Welcome to the capture wiki!
+Neutron Capture is a simple open-source server that allows for Pageres to be used as a Rest API.
