@@ -8,18 +8,18 @@ The Rest API documentation is relatively straight-forward. It has the name of th
 
 Renders a website into an image and then sends the client the file stream.
 
-**URL** `/api/v1/capture?url=x&sizes=x1,x2,x3&variousOptions=x`  
+**URL** `/api/v1/capture?url=x&size=1280x720&variousOptions=x`  
 **Method** `GET`  
 
 **Params**  
 None
 
 **Query Params**  
-`url: String` - Default 100. Limits the number of results for performance reasons.  
+`url: String` - Url starting with http:// or https://.
 
-`sizes: String[]` - List of strings containing the sizes that should be rendered.  
-Format: WidthxHeight,Width2xHeight2  
-Example: 1920x1080,1280x720
+`size: String` - The size at which the page should be rendered at.
+Format: WidthxHeight
+Example: 1920x1080
 
 `many options` - There are many options not shown here for brevity. If you want to read more on the various features available, check out <a style="color:#5353EC;" href="https://github.com/sindresorhus/pageres">pageres</a>
 
