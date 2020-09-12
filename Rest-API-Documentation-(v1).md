@@ -25,7 +25,7 @@ Example: 1920x1080
 
 `nocache: Boolean` - **Optional**. Set true if you don't want caching. (Not caching will incur costs upon repeatedly calling the same endpoint!)
 
-`many options` - There are many options not shown here for brevity. If you want to read more on the various features available, check out <a style="color:#5353EC;" href="https://github.com/sindresorhus/pageres">pageres</a>
+`many options` - There are many options not shown here for brevity. If you want to read more on the various features available, check out <a style="color:#5353EC;" href="https://github.com/Neutron-Creative/pageres">pageres</a>
 
 **Example**  
 GET /api/v1/capture?url=https://google.com&sizes=400x800&crop=true
